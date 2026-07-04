@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FARPUM AL-NUR</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <div class="logo-circle">
+                    <i class="fa-solid fa-mosque"></i>
+                </div>
+                <h1>FARPUM AL-NUR</h1>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+        
+        <!-- Sidebar Menu -->
+        <nav id="sidebar-nav">
+            <div class="close-btn" id="close-menu"><i class="fa-solid fa-xmark"></i></div>
+            <ul>
+                <li><a href="#" onclick="showSection('home')"><i class="fa-solid fa-house"></i> Beranda</a></li>
+                <li><a href="#" onclick="showSection('products')"><i class="fa-solid fa-bag-shopping"></i> Produk</a></li>
+                <li><a href="#" onclick="showSection('order-info')"><i class="fa-solid fa-list-check"></i> Cara Order</a></li>
+                <li><a href="#" onclick="showSection('about')"><i class="fa-solid fa-circle-info"></i> Tentang Kami</a></li>
+                <li><a href="#" onclick="showSection('contact')"><i class="fa-solid fa-address-book"></i> Kontak</a></li>
+                <li><a href="#" onclick="showSection('policy')"><i class="fa-solid fa-shield-halved"></i> Kebijakan</a></li>
+                <li class="admin-link"><a href="#" onclick="showSection('login')"><i class="fa-solid fa-lock"></i> Login Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- SECTION: BERANDA -->
+        <section id="home" class="active-section">
+            <div class="banner-container">
+                <img src="https://i.imgur.com/OehADSh.png" alt="Banner Farpum Al-Nur" class="parallax-bg">
+                <div class="banner-overlay">
+                    <div class="banner-text" data-aos="fade-up">
+                        <h2>Selamat Datang di FARPUM AL-NUR</h2>
+                        <p>Kualitas Premium, Pelayanan Terbaik.</p>
+                        <button class="btn-primary" onclick="showSection('products')">Lihat Produk</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="container section-padding">
+                <h3 class="section-title" data-aos="fade-right">Keunggulan Kami</h3>
+                <div class="features-grid">
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <h4>Pengiriman Cepat</h4>
+                        <p>Proses order mudah dan pengiriman aman.</p>
+                    </div>
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fa-solid fa-star"></i>
+                        <h4>Kualitas Premium</h4>
+                        <p>Produk pilihan dengan standar tinggi.</p>
+                    </div>
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fa-solid fa-headset"></i>
+                        <h4>Layanan 24/7</h4>
+                        <p>Siap membantu kebutuhan Anda kapan saja.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: PRODUK -->
+        <section id="products" class="hidden-section">
+            <div class="container section-padding">
+                <h3 class="section-title text-center" data-aos="fade-down">Katalog Produk</h3>
+                <div id="product-grid" class="product-grid">
+                    <!-- Produk akan dimuat di sini oleh JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: CARA ORDER -->
+        <section id="order-info" class="hidden-section">
+            <div class="container section-padding">
+                <h3 class="section-title text-center" data-aos="zoom-in">Cara Pemesanan</h3>
+                <div class="steps-container">
+                    <div class="step-item" data-aos="fade-right">
+                        <span class="step-number">1</span>
+                        <h4>Pilih Produk</h4>
+                        <p>Telusuri katalog kami dan pilih produk yang Anda inginkan.</p>
+                    </div>
+                    <div class="step-item" data-aos="fade-left">
+                        <span class="step-number">2</span>
+                        <h4>Klik Pesan</h4>
+                        <p>Tekan tombol pesan pada produk pilihan Anda.</p>
+                    </div>
+                    <div class="step-item" data-aos="fade-right">
+                        <span class="step-number">3</span>
+                        <h4>Isi Data Lengkap</h4>
+                        <p>Masukkan nama, alamat, dan aktifkan lokasi GPS.</p>
+                    </div>
+                    <div class="step-item" data-aos="fade-left">
+                        <span class="step-number">4</span>
+                        <h4>Kirim Pesanan</h4>
+                        <p>Data akan terkirim ke admin untuk diproses.</p>
+                    </div>
+                    <div class="step-item" data-aos="fade-right">
+                        <span class="step-number">5</span>
+                        <h4>Proses & Kirim</h4>
+                        <p>Admin memproses pesanan dan barang dikirim ke alamat Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: TENTANG KAMI -->
+        <section id="about" class="hidden-section">
+            <div class="container section-padding">
+                <h3 class="section-title text-center">Tentang Kami</h3>
+                <div class="about-content" data-aos="fade-up">
+                    <p>FARPUM AL-NUR adalah penyedia layanan dan produk berkualitas yang mengutamakan kepuasan pelanggan. Kami berkomitmen memberikan pelayanan terbaik dengan integritas dan profesionalisme.</p>
+                    <div class="contact-details">
+                        <p><i class="fa-solid fa-envelope"></i> paisjibrud@gmail.com</p>
+                        <p><i class="fa-brands fa-whatsapp"></i> <span id="display-wa-about">085716768185</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: KONTAK -->
+        <section id="contact" class="hidden-section">
+            <div class="container section-padding">
+                <h3 class="section-title text-center">Hubungi Kami</h3>
+                <div class="social-links" data-aos="zoom-in">
+                    <a href="#" class="social-btn whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                    <a href="#" class="social-btn instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="#" class="social-btn tiktok"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: KEBIJAKAN -->
+        <section id="policy" class="hidden-section">
+            <div class="container section-padding">
+                <h3 class="section-title text-center">Kebijakan Privasi</h3>
+                <div class="policy-text" data-aos="fade-up">
+                    <p>Kami menjaga kerahasiaan data pribadi Anda. Lokasi GPS hanya digunakan untuk memudahkan proses pengiriman. Data tidak akan disebarluaskan kepada pihak ketiga tanpa izin.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: LOGIN ADMIN -->
+        <section id="login" class="hidden-section">
+            <div class="container section-padding">
+                <div class="login-box" data-aos="flip-left">
+                    <h3>Login Admin</h3>
+                    <form id="admin-login-form">
+                        <div class="input-group">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="admin-user" placeholder="Username" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="admin-pass" placeholder="Password" required>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Masuk Dashboard</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: DASHBOARD ADMIN -->
+        <section id="dashboard" class="hidden-section">
+            <div class="container section-padding">
+                <div class="dashboard-header">
+                    <h3>Panel Admin</h3>
+                    <button class="btn-secondary" onclick="logoutAdmin()">Keluar <i class="fa-solid fa-right-from-bracket"></i></button>
+                </div>
+
+                <div class="admin-tabs">
+                    <button class="tab-btn active" onclick="switchAdminTab('upload')">Upload Produk</button>
+                    <button class="tab-btn" onclick="switchAdminTab('list-prod')">Daftar Produk</button>
+                    <button class="tab-btn" onclick="switchAdminTab('orders')">Daftar Pesanan</button>
+                    <button class="tab-btn" onclick="switchAdminTab('settings')">Pengaturan</button>
+                </div>
+
+                <!-- Tab: Upload Produk -->
+                <div id="tab-upload" class="admin-tab-content active">
+                    <div class="card-form">
+                        <h4>Tambah Produk Baru</h4>
+                        <form id="add-product-form">
+                            <div class="form-group">
+                                <label>Nama Produk</label>
+                                <input type="text" id="prod-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Deskripsi</label>
+                                <textarea id="prod-desc" rows="3" required></textarea>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Harga (Rp)</label>
+                                    <input type="number" id="prod-price" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Nomor Seri</label>
+                                    <input type="text" id="prod-serial" placeholder="Contoh: SN-001" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>URL Foto Produk</label>
+                                <input type="url" id="prod-img" placeholder="https://..." required>
+                            </div>
+                            <button type="submit" class="btn-primary">Simpan Produk</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Tab: Daftar Produk -->
+                <div id="tab-list-prod" class="admin-tab-content">
+                    <h4>Manajemen Produk</h4>
+                    <div id="admin-product-list" class="admin-list-container">
+                        <!-- List produk admin -->
+                    </div>
+                </div>
+
+                <!-- Tab: Daftar Pesanan -->
+                <div id="tab-orders" class="admin-tab-content">
+                    <h4>Riwayat Pesanan Masuk</h4>
+                    <div id="admin-order-list" class="admin-list-container">
+                        <!-- List pesanan -->
+                    </div>
+                </div>
+
+                <!-- Tab: Pengaturan -->
+                <div id="tab-settings" class="admin-tab-content">
+                    <div class="card-form">
+                        <h4>Pengaturan Toko</h4>
+                        <div class="form-group">
+                            <label>Nomor WhatsApp Admin (Untuk menerima order)</label>
+                            <input type="text" id="setting-wa" value="085716768185">
+                        </div>
+                        <button onclick="saveSettings()" class="btn-primary">Simpan Pengaturan</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>FARPUM AL-NUR</h3>
+                <p>Copyright © 2026 FARPUM AL-NUR</p>
+            </div>
+            <div class="footer-dev">
+                <p>Developer: <strong>EL-KARIEM</strong></p>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL: FORM PEMESANAN -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Form Pemesanan</h3>
+            <p id="modal-product-name" class="modal-subtitle"></p>
+            
+            <form id="checkout-form">
+                <input type="hidden" id="order-prod-id">
+                
+                <div class="form-group">
+                    <label>Nama Pembeli</label>
+                    <input type="text" id="cust-name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Nomor WhatsApp</label>
+                    <input type="tel" id="cust-wa" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Jumlah Pesanan</label>
+                    <input type="number" id="cust-qty" value="1" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Alamat Lengkap</label>
+                    <textarea id="cust-address" rows="2" required></textarea>
+                </div>
+
+                <div class="form-group location-group">
+                    <label>Lokasi GPS</label>
+                    <div class="location-box">
+                        <button type="button" id="btn-get-loc" class="btn-secondary small"><i class="fa-solid fa-location-dot"></i> Ambil Lokasi</button>
+                        <input type="hidden" id="cust-lat">
+                        <input type="hidden" id="cust-lng">
+                        <span id="loc-status">Belum diambil</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Catatan Tambahan</label>
+           
